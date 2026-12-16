@@ -741,7 +741,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "學思達講義", "title": "學思達講義《菜蔬叫啥名》", "img": "handout.webp?v=615b8e78", "pdf": "handout.pdf?v=c269b92f", "name": "詹宗龍-菜蔬叫啥名-學思達講義.pdf"}], LINKS = [];
+  const DOCS = [{"tab": "學思達講義", "title": "學思達講義《菜蔬叫啥名》", "img": ["handout-1.webp?v=9a6f1eed", "handout-2.webp?v=42262f5c", "handout-3.webp?v=5aae8305", "handout-4.webp?v=6b283914", "handout-5.webp?v=75fc4617"], "pdf": "handout.pdf?v=bf1d35cd", "name": "詹宗龍-菜蔬叫啥名-小組講義.pdf", "wide": true}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
