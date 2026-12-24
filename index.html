@@ -749,7 +749,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《菜蔬叫啥名》", "img": ["handout-1.webp?v=f4c913a6", "handout-2.webp?v=a94d916d", "handout-3.webp?v=a2b1a990", "handout-4.webp?v=58b5efb4", "handout-5.webp?v=253ee0c0"], "pdf": "handout.pdf?v=b7b24af2", "name": "詹宗龍-菜蔬叫啥名-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=09e2c2fd"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《菜蔬叫啥名》", "img": ["handout-personal-1.webp?v=5597bb50", "handout-personal-2.webp?v=93727e6d"], "pdf": "handout-personal.pdf?v=6aa58b4e", "name": "詹宗龍-菜蔬叫啥名-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=29711c17"}], LINKS = [];
+  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《菜蔬叫啥名》", "img": ["handout-1.webp?v=f4c913a6", "handout-2.webp?v=a94d916d", "handout-3.webp?v=a2b1a990", "handout-4.webp?v=58b5efb4", "handout-5.webp?v=253ee0c0"], "pdf": "handout.pdf?v=b7b24af2", "name": "詹宗龍-菜蔬叫啥名-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=09e2c2fd"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《菜蔬叫啥名》", "img": ["handout-personal-1.webp?v=c6bbfc08", "handout-personal-2.webp?v=93727e6d"], "pdf": "handout-personal.pdf?v=caf11bff", "name": "詹宗龍-菜蔬叫啥名-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=b3e34c9c"}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
